@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect" />
+    <link as="style"
+        href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900"
+        onload="this.rel='stylesheet'" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#0689f4",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1a23",
+                    },
+                    fontFamily: {
+                        display: ["Inter"],
+                    },
+                    borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+                },
+            },
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/scrollbar.css" />
+    <title>Technotex Product Listing</title>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+    <div class="flex min-h-screen flex-col">
+
+<!--Navbar-->
+
+
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800">
+    <div class="container mx-auto px-4">
+        <div class="flex h-20 items-center justify-between">
+            
+            <a class="flex items-center gap-3 text-gray-900 dark:text-white" href="#">
+                <img class="h-7 w-7 text-primary" src="photo_6244419846502731125_x.jpg">
+            </img>
+                <span class="text-xl font-bold tracking-tighter">Technotex</span>
+            </a>
+
+            <nav class="hidden items-center gap-8 md:flex text-gray-600 dark:text-gray-300">
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="./home.html">Home</a>
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="./about.html">About Us</a>
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="./gallery.html">Gallery</a>
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="./product-list-page.html">Products</a>
+            </nav>
+
+            <a href="./contact.html">
+                <button class="hidden min-w-[120px] items-center justify-center rounded-full h-10 px-6 bg-primary text-white text-sm font-bold shadow-lg transition-transform hover:scale-105 md:flex">
+                    Contact Us
+                </button>
+            </a>
+            
+            <button id="mobile-menu-toggle" class="md:hidden p-2 rounded-lg text-gray-900 dark:text-white hover:text-primary transition-colors" aria-label="Toggle Menu">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+
+        </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden absolute top-[80px] left-0 w-full bg-background-light dark:bg-background-dark shadow-xl md:hidden z-50">
+        <nav class="flex flex-col gap-4 p-4 text-gray-800 dark:text-gray-200">
+            <a class="text-lg font-medium py-2 border-b border-gray-200 dark:border-gray-800 hover:text-primary transition-colors" href="./home.html">Home</a>
+            <a class="text-lg font-medium py-2 border-b border-gray-200 dark:border-gray-800 hover:text-primary transition-colors" href="./about.html">About Us</a>
+            <a class="text-lg font-medium py-2 border-b border-gray-200 dark:border-gray-800 hover:text-primary transition-colors" href="./gallery.html">Gallery</a>
+            <a class="text-lg font-medium py-2 border-b border-gray-200 dark:border-gray-800 hover:text-primary transition-colors" href="./product-list-page.html">Products</a>
+            <a href="./contact.html">
+                <button
+                    class="w-full mt-4 items-center justify-center rounded-full h-10 px-6 bg-primary text-white text-sm font-bold shadow-lg transition-transform hover:scale-105">
+                    Contact Us
+                </button>
+            </a>
+        </nav>
+    </div>
+</header>
+<!--Main Part-->
+        <main class="flex-grow">
+            <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+                <div class="mb-12 text-center">
+                    <h1 class="text-4xl font-extrabold tracking-tight text-gray-900 dark:text-white sm:text-5xl">Our
+                        Products</h1>
+                    <p class="mt-4 max-w-2xl mx-auto text-lg text-gray-500 dark:text-gray-400">
+                        Explore our range of high-performance technical textiles designed for diverse industrial and
+                        commercial applications.
+                    </p>
+                </div>
+                <div class="mb-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                    <div class="relative flex-grow">
+                        <span
+                            class="material-symbols-outlined pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 dark:text-gray-500">
+                            search </span>
+                        <input
+                            class="w-full rounded-lg border-gray-200 dark:border-gray-700 bg-background-light dark:bg-background-dark py-2.5 pl-10 pr-4 text-sm text-gray-900 dark:text-white focus:border-primary focus:ring-primary"
+                            placeholder="Search products..." type="search" id="search-input" />
+                        <div id="search-suggestions" class="hidden absolute left-0 right-0 top-full mt-1 max-h-60 overflow-y-auto rounded-lg border border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-800 shadow-lg z-50">
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button
+                            class="rounded-full px-4 py-1.5 text-sm font-medium text-white bg-primary transition-colors">
+                            All
+                        </button>
+                        <button
+                            class="rounded-full px-4 py-1.5 text-sm font-medium text-gray-600 dark:text-gray-300 bg-gray-200/50 dark:bg-gray-700/50 hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+                            Coated
+                        </button>
+                        <button
+                            class="rounded-full px-4 py-1.5 text-sm font-medium text-gray-600 dark:text-gray-300 bg-gray-200/50 dark:bg-gray-700/50 hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+                            Laminated
+                        </button>
+                        <button
+                            class="rounded-full px-4 py-1.5 text-sm font-medium text-gray-600 dark:text-gray-300 bg-gray-200/50 dark:bg-gray-700/50 hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+                            Specialty
+                        </button>
+                    </div>
+                </div>
+                <div id="products-grid" class="grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 xl:gap-x-8">
+                    <!-- Products will be dynamically populated here -->
+                </div>
+                
+                <!-- Search suggestions container -->
+                <div id="search-suggestions" class="hidden absolute z-50 w-full max-w-md bg-white dark:bg-gray-800 shadow-lg rounded-lg mt-1 overflow-hidden">
+                    <!-- Search suggestions will be dynamically populated here -->
+                </div>
+                <nav
+                    class="mt-12 flex items-center justify-center border-t border-gray-200/50 dark:border-gray-700/50 px-4 pt-8 sm:px-0">
+                           </main>
+    </div>
+ 
+
+    
+     <!--Footer-->
+<footer class="bg-background-light dark:bg-background-dark border-t border-primary/10">
+    <div class="container mx-auto px-4 py-16">
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-10 border-b pb-12 border-primary/10">
+
+            <div class="col-span-2 lg:col-span-2 flex flex-col gap-4">
+                <div class="flex items-center gap-3">
+                     <img class="h-7 w-7 text-primary" src="photo_6244419846502731125_x.jpg">
+            </img>
+                    <span class="text-xl font-bold">Technotex</span>
+                </div>
+                <p class="text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 max-w-sm">
+                    Engineering high-performance textile solutions for a sustainable future. Driving innovation across industries.
+                </p>
+            </div>
+
+            <div class="col-span-1">
+                <h3 class="text-lg font-semibold mb-4 text-primary">Quick Links</h3>
+                <nav class="flex flex-col gap-3 text-sm">
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./home.html">Home</a>
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./gallery.html">Gallery</a>
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./product-list-page.html">Products</a>
+                </nav>
+            </div>
+
+            <div class="col-span-1">
+                <h3 class="text-lg font-semibold mb-4 text-primary">Company</h3>
+                <nav class="flex flex-col gap-3 text-sm">
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./about.html">About Us</a>
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./terms-conditions.html">Terms & Conditions</a>
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./privacy-policy.html">Privacy Policy</a>
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./sustainability.html">Sustainability</a>
+                </nav>
+            </div>
+
+            <div class="col-span-2 md:col-span-1">
+                <h3 class="text-lg font-semibold mb-4 text-primary">Get In Touch</h3>
+                <p class="text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 mb-4">
+                    Email: sales@technotexcorp.in
+                </p>
+                <p class="text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 mb-4">
+                    Phone: +91 7003021505
+                </p>
+                  <p class="text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 mb-4">
+                    Address: 12/1/32, Feeder road, Shyamnagar, North 24 parganas - 743127, Kolkata, West bengal, India
+                </p>
+                <div class="flex gap-4">
+                    <a href="#" class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors">
+                        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">...</svg> </a>
+                    <a href="#" class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors">
+                        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">...</svg> </a>
+                    <a href="#" class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors">
+                        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">...</svg> </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-8 flex flex-col items-center justify-between gap-4 md:flex-row">
+            <p class="text-sm text-[#0f1a23]/50 dark:text-[#f5f7f8]/50">
+                © 2025 Technotex. All rights reserved.
+            </p>
+            <nav class="flex gap-4 text-xs">
+                <a class="text-[#0f1a23]/50 dark:text-[#f5f7f8]/50 hover:text-primary transition-colors" href="./accessibility.html">Accessibility</a>
+                <a class="text-[#0f1a23]/50 dark:text-[#f5f7f8]/50 hover:text-primary transition-colors" href="./sitemap.html">Sitemap</a>
+            </nav>
+        </div>
+
+    </div>
+</footer>
+
+
+
+
+    <!--Javascript-->
+<script src="product.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Mobile menu toggle
+    const toggleButton = document.getElementById('mobile-menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    if (toggleButton && mobileMenu) {
+        toggleButton.addEventListener('click', function() {
+            mobileMenu.classList.toggle('hidden');
+        });
+    }
+
+    // Product data
+    const products = [
+           { name: "PVC coated Fabric", category: "coated", url: "pvc-coated-fabric.html" },
+           { name: "TPU coated fabric", category: "coated", url: "tpu-coated-fabric.html" },
+           { name: "Blackout Fabric", category: "specialty", url: "blackout-fabric.html" },
+           { name: "Tensile Membrane", category: "specialty", url: "tensile-membrane.html" },
+           { name: "PTFE", category: "specialty", url: "ptfe.html" },
+           { name: "ETFE Film", category: "specialty", url: "etfe-film.html" },
+           { name: "PVC coated tarpauline fabric", category: "coated", url: "pvc-coated-tarpauline-fabric.html" },
+           { name: "HDPE tarpauline fabric", category: "laminated", url: "hdpe-tarpauline-fabric.html" },
+           { name: "Biogas Fabric", category: "specialty", url: "biogas-fabric.html" },
+           { name: "German Hanger Tent", category: "specialty", url: "german-hanger-tent.html" },
+           { name: "Pagoda Tent", category: "specialty", url: "pagoda-tent.html" },
+           { name: "Gazebo Tent", category: "specialty", url: "gazebo-tent.html" }
+    ];
+
+    // DOM elements
+    const productsGrid = document.getElementById('products-grid');
+    const searchInput = document.querySelector('input[type="search"]');
+    const searchSuggestions = document.getElementById('search-suggestions');
+    const filterButtons = document.querySelectorAll('button');
+
+    // Display products
+    function displayProducts(filteredProducts) {
+        productsGrid.innerHTML = '';
+        filteredProducts.forEach(product => {
+            const productElement = document.createElement('div');
+            productElement.className = 'group relative flex flex-col';
+            productElement.innerHTML = `
+                <div class="aspect-square w-full overflow-hidden rounded-lg bg-gray-100 dark:bg-gray-800">
+                    <img alt="${product.name}"
+                        class="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
+                        src="assets/placeholder.jpg" />
+                </div>
+                <div class="mt-4 flex flex-grow flex-col">
+                    <h3 class="text-sm font-semibold text-gray-900 dark:text-white">
+                        <a href="${product.url}">
+                            <span aria-hidden="true" class="absolute inset-0"></span>
+                            ${product.name}
+                        </a>
+                    </h3>
+                </div>
+            `;
+            productsGrid.appendChild(productElement);
+        });
+    }
+
+    // Search functionality
+    searchInput.addEventListener('input', (e) => {
+        const searchText = e.target.value.toLowerCase();
+        if (searchText) {
+            const suggestions = products.filter(product => 
+                product.name.toLowerCase().includes(searchText)
+            );
+            showSuggestions(suggestions);
+        } else {
+            searchSuggestions.classList.add('hidden');
+        }
+    });
+
+    // Show search suggestions
+    function showSuggestions(suggestions) {
+        if (suggestions.length === 0) {
+            searchSuggestions.classList.add('hidden');
+            return;
+        }
+
+        searchSuggestions.innerHTML = '';
+        suggestions.forEach(product => {
+            const div = document.createElement('div');
+            div.className = 'p-2 hover:bg-gray-100 dark:hover:bg-gray-700 cursor-pointer';
+            div.textContent = product.name;
+            div.addEventListener('click', () => {
+                window.location.href = product.url;
+            });
+            searchSuggestions.appendChild(div);
+        });
+        searchSuggestions.classList.remove('hidden');
+    }
+
+    // Hide suggestions when clicking outside
+    document.addEventListener('click', (e) => {
+        if (!searchInput.contains(e.target)) {
+            searchSuggestions.classList.add('hidden');
+        }
+    });
+
+    // Filter functionality
+    filterButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            const category = button.textContent.toLowerCase().trim();
+            
+            // Update active button styles
+            filterButtons.forEach(btn => {
+                btn.classList.remove('bg-primary', 'text-white');
+                btn.classList.add('bg-gray-200/50', 'dark:bg-gray-700/50', 'text-gray-600', 'dark:text-gray-300');
+            });
+            button.classList.remove('bg-gray-200/50', 'dark:bg-gray-700/50', 'text-gray-600', 'dark:text-gray-300');
+            button.classList.add('bg-primary', 'text-white');
+
+            // Filter products
+            const filteredProducts = category === 'all' 
+                ? products 
+                : products.filter(product => product.category === category);
+            displayProducts(filteredProducts);
+        });
+    });
+
+    // Initial display
+    displayProducts(products);
+});
+</script>
+</body>
+
+</html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Technotex Sustainability</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#0689f4",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1a23",
+                    },
+                    fontFamily: {
+                        display: ["Inter"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        lg: "0.5rem",
+                        xl: "0.75rem",
+                        full: "9999px",
+                    },
+                },
+            },
+        };
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+        }
+    </style>
+    <link rel="stylesheet" href="assets/scrollbar.css" />
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-[#0f1a23] dark:text-[#f5f7f8]">
+    <div class="flex min-h-screen flex-col">
+<!--Navbar-->
+
+
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800">
+    <div class="container mx-auto px-4">
+        <div class="flex h-20 items-center justify-between">
+            
+            <a class="flex items-center gap-3 text-gray-900 dark:text-white" href="#">
+                <img class="h-7 w-7 text-primary" src="photo_6244419846502731125_x.jpg">
+            </img>
+                <span class="text-xl font-bold tracking-tighter">Technotex</span>
+            </a>
+
+            <nav class="hidden items-center gap-8 md:flex text-gray-600 dark:text-gray-300">
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="./home.html">Home</a>
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="./about.html">About Us</a>
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="./gallery.html">Gallery</a>
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="./product-list-page.html">Products</a>
+            </nav>
+
+            <a href="./contact.html">
+                <button class="hidden min-w-[120px] items-center justify-center rounded-full h-10 px-6 bg-primary text-white text-sm font-bold shadow-lg transition-transform hover:scale-105 md:flex">
+                    Contact Us
+                </button>
+            </a>
+            
+            <button id="mobile-menu-toggle" class="md:hidden p-2 rounded-lg text-gray-900 dark:text-white hover:text-primary transition-colors" aria-label="Toggle Menu">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+
+        </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden absolute top-[80px] left-0 w-full bg-background-light dark:bg-background-dark shadow-xl md:hidden z-50">
+        <nav class="flex flex-col gap-4 p-4 text-gray-800 dark:text-gray-200">
+            <a class="text-lg font-medium py-2 border-b border-gray-200 dark:border-gray-800 hover:text-primary transition-colors" href="./home.html">Home</a>
+            <a class="text-lg font-medium py-2 border-b border-gray-200 dark:border-gray-800 hover:text-primary transition-colors" href="./about.html">About Us</a>
+            <a class="text-lg font-medium py-2 border-b border-gray-200 dark:border-gray-800 hover:text-primary transition-colors" href="./gallery.html">Gallery</a>
+            <a class="text-lg font-medium py-2 border-b border-gray-200 dark:border-gray-800 hover:text-primary transition-colors" href="./product-list-page.html">Products</a>
+            <a href="./contact.html">
+                <button
+                    class="w-full mt-4 items-center justify-center rounded-full h-10 px-6 bg-primary text-white text-sm font-bold shadow-lg transition-transform hover:scale-105">
+                    Contact Us
+                </button>
+            </a>
+        </nav>
+    </div>
+</header>
+        <main class="flex-grow">
+            <div class="container mx-auto px-4 py-16 sm:px-6 lg:px-8">
+                <div class="mx-auto max-w-4xl">
+                    <div class="text-center">
+                        <p class="font-semibold text-primary">Our Commitment to the Planet</p>
+                        <h2 class="mt-2 text-4xl font-bold tracking-tight sm:text-5xl">Sustainability at Technotex</h2>
+                        <p class="mt-6 max-w-2xl mx-auto text-lg leading-8 text-[#0f1a23]/80 dark:text-[#f5f7f8]/80">
+                            At Technotex, we are deeply committed to sustainability, recognizing our responsibility to
+                            protect the environment and contribute to a more sustainable future. Our
+                            approach is holistic, encompassing every aspect of our operations.
+                        </p>
+                    </div>
+                    <div class="mt-20 space-y-20">
+                        <div class="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-3">
+                            <div class="flex flex-col items-center text-center">
+                                <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/20">
+                                    <span class="material-symbols-outlined text-primary text-3xl"> recycling </span>
+                                </div>
+                                <h3 class="mt-4 text-lg font-semibold">Eco-Friendly Materials</h3>
+                                <p class="mt-2 text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70">
+                                    We prioritize recycled, bio-based, and low-impact materials, minimizing reliance on
+                                    virgin resources and reducing our carbon footprint.
+                                </p>
+                            </div>
+                            <div class="flex flex-col items-center text-center">
+                                <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/20">
+                                    <span class="material-symbols-outlined text-primary text-3xl"> factory </span>
+                                </div>
+                                <h3 class="mt-4 text-lg font-semibold">Responsible Manufacturing</h3>
+                                <p class="mt-2 text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70">
+                                    Our processes are designed to minimize energy, water, and emissions. We adhere to
+                                    strict environmental standards and seek optimization.
+                                </p>
+                            </div>
+                            <div class="flex flex-col items-center text-center">
+                                <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary/20">
+                                    <span class="material-symbols-outlined text-primary text-3xl"> aod </span>
+                                </div>
+                                <h3 class="mt-4 text-lg font-semibold">Waste Reduction</h3>
+                                <p class="mt-2 text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70">
+                                    We are committed to reducing waste across our operations, from minimizing material
+                                    waste to promoting product durability and recyclability.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="relative">
+                            <div aria-hidden="true" class="absolute inset-0 flex items-center">
+                                <div class="w-full border-t border-primary/20"></div>
+                            </div>
+                            <div class="relative flex justify-center">
+                                <span
+                                    class="bg-background-light dark:bg-background-dark px-3 text-2xl font-semibold text-primary">Our
+                                    Progress</span>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-center text-lg leading-8 text-[#0f1a23]/80 dark:text-[#f5f7f8]/80">
+                                We actively track our sustainability performance, setting ambitious targets and
+                                regularly reporting on our progress. We collaborate with industry partners, research
+                                institutions, and sustainability experts to drive innovation and share best practices.
+                            </p>
+                        </div>
+                        <div class="space-y-12">
+                            <div class="relative pl-8">
+                                <div class="absolute left-0 top-0 h-full w-px bg-primary/20"></div>
+                                <div
+                                    class="absolute -left-[9px] top-1 h-4 w-4 rounded-full bg-primary ring-4 ring-background-light dark:ring-background-dark">
+                                </div>
+                                <p class="text-sm font-semibold text-primary">2021</p>
+                                <h4 class="mt-1 text-lg font-semibold">Achieved Zero Waste to Landfill</h4>
+                                <p class="mt-1 text-base text-[#0f1a23]/70 dark:text-[#f5f7f8]/70">Our main
+                                    manufacturing facility successfully eliminated landfill waste through comprehensive
+                                    recycling and composting programs.</p>
+                            </div>
+                            <div class="relative pl-8">
+                                <div class="absolute left-0 top-0 h-full w-px bg-primary/20"></div>
+                                <div
+                                    class="absolute -left-[9px] top-1 h-4 w-4 rounded-full bg-primary ring-4 ring-background-light dark:ring-background-dark">
+                                </div>
+                                <p class="text-sm font-semibold text-primary">2022</p>
+                                <h4 class="mt-1 text-lg font-semibold">Launched Bio-Based Product Line</h4>
+                                <p class="mt-1 text-base text-[#0f1a23]/70 dark:text-[#f5f7f8]/70">Introduced a new
+                                    range of textiles made from renewable, plant-derived materials, reducing our
+                                    dependence on fossil fuels.</p>
+                            </div>
+                            <div class="relative pl-8">
+                                <div
+                                    class="absolute -left-[9px] top-1 h-4 w-4 rounded-full bg-primary ring-4 ring-background-light dark:ring-background-dark">
+                                </div>
+                                <p class="text-sm font-semibold text-primary">2023</p>
+                                <h4 class="mt-1 text-lg font-semibold">Partnered with Environmental Research Institute
+                                </h4>
+                                <p class="mt-1 text-base text-[#0f1a23]/70 dark:text-[#f5f7f8]/70">Began a multi-year
+                                    collaboration to research and develop next-generation sustainable coating
+                                    technologies.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+     <!--Footer-->
+<footer class="bg-background-light dark:bg-background-dark border-t border-primary/10">
+    <div class="container mx-auto px-4 py-16">
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-10 border-b pb-12 border-primary/10">
+
+            <div class="col-span-2 lg:col-span-2 flex flex-col gap-4">
+                <div class="flex items-center gap-3">
+                     <img class="h-7 w-7 text-primary" src="photo_6244419846502731125_x.jpg">
+            </img>
+                    <span class="text-xl font-bold">Technotex</span>
+                </div>
+                <p class="text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 max-w-sm">
+                    Engineering high-performance textile solutions for a sustainable future. Driving innovation across industries.
+                </p>
+            </div>
+
+            <div class="col-span-1">
+                <h3 class="text-lg font-semibold mb-4 text-primary">Quick Links</h3>
+                <nav class="flex flex-col gap-3 text-sm">
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./home.html">Home</a>
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./gallery.html">Gallery</a>
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./product-list-page.html">Products</a>
+                </nav>
+            </div>
+
+            <div class="col-span-1">
+                <h3 class="text-lg font-semibold mb-4 text-primary">Company</h3>
+                <nav class="flex flex-col gap-3 text-sm">
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./about.html">About Us</a>
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./terms-conditions.html">Terms & Conditions</a>
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./privacy-policy.html">Privacy Policy</a>
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./sustainability.html">Sustainability</a>
+                </nav>
+            </div>
+
+            <div class="col-span-2 md:col-span-1">
+                <h3 class="text-lg font-semibold mb-4 text-primary">Get In Touch</h3>
+                <p class="text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 mb-4">
+                    Email: sales@technotexcorp.in
+                </p>
+                <p class="text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 mb-4">
+                    Phone: +91 7003021505
+                </p>
+                  <p class="text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 mb-4">
+                    Address: 12/1/32, Feeder road, Shyamnagar, North 24 parganas - 743127, Kolkata, West bengal, India
+                </p>
+                <div class="flex gap-4">
+                    <a href="#" class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors">
+                        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">...</svg> </a>
+                    <a href="#" class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors">
+                        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">...</svg> </a>
+                    <a href="#" class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors">
+                        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">...</svg> </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-8 flex flex-col items-center justify-between gap-4 md:flex-row">
+            <p class="text-sm text-[#0f1a23]/50 dark:text-[#f5f7f8]/50">
+                © 2025 Technotex. All rights reserved.
+            </p>
+            <nav class="flex gap-4 text-xs">
+                <a class="text-[#0f1a23]/50 dark:text-[#f5f7f8]/50 hover:text-primary transition-colors" href="./accessibility.html">Accessibility</a>
+                <a class="text-[#0f1a23]/50 dark:text-[#f5f7f8]/50 hover:text-primary transition-colors" href="./sitemap.html">Sitemap</a>
+            </nav>
+        </div>
+
+    </div>
+</footer>
+  <!--Javascript-->
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // 1. Get references to the button and the menu container
+    const toggleButton = document.getElementById('mobile-menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    // 2. Add a click listener to the toggle button
+    if (toggleButton && mobileMenu) {
+        toggleButton.addEventListener('click', function() {
+            // Toggles the 'hidden' Tailwind class on the mobile menu element
+            mobileMenu.classList.toggle('hidden');
+        });
+    }
+});
+
+</script>
+</body>
+
+</html>

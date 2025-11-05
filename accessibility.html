@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Technotex - Accessibility</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#0689f4",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#0f1a23",
+                    },
+                    fontFamily: {
+                        display: ["Inter"],
+                    },
+                    borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+                },
+            },
+        };
+    </script>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="assets/scrollbar.css" />
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-[#0f1a23] dark:text-[#f5f7f8]">
+    <div class="flex min-h-screen w-full flex-col">
+
+
+<!--Navbar-->
+
+
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800">
+    <div class="container mx-auto px-4">
+        <div class="flex h-20 items-center justify-between">
+            
+            <a class="flex items-center gap-3 text-gray-900 dark:text-white" href="#">
+                 <img class="h-7 w-7 text-primary" src="photo_6244419846502731125_x.jpg">
+            </img>
+                    <img src="assets/technotex-logo.jpg" alt="Technotex Logo" class="h-8 w-8 object-contain" style="margin-right:8px;" />
+                    <span class="text-xl font-bold tracking-tighter">Technotex</span>
+            </a>
+
+            <nav class="hidden items-center gap-8 md:flex text-gray-600 dark:text-gray-300">
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="./home.html">Home</a>
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="./about.html">About Us</a>
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="./gallery.html">Gallery</a>
+                <a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="./product-list-page.html">Products</a>
+            </nav>
+
+            <a href="./contact.html">
+                <button class="hidden min-w-[120px] items-center justify-center rounded-full h-10 px-6 bg-primary text-white text-sm font-bold shadow-lg transition-transform hover:scale-105 md:flex">
+                    Contact Us
+                </button>
+            </a>
+            
+            <button id="mobile-menu-toggle" class="md:hidden p-2 rounded-lg text-gray-900 dark:text-white hover:text-primary transition-colors" aria-label="Toggle Menu">
+                <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+
+        </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden absolute top-[80px] left-0 w-full bg-background-light dark:bg-background-dark shadow-xl md:hidden z-50">
+        <nav class="flex flex-col gap-4 p-4 text-gray-800 dark:text-gray-200">
+            <a class="text-lg font-medium py-2 border-b border-gray-200 dark:border-gray-800 hover:text-primary transition-colors" href="./home.html">Home</a>
+            <a class="text-lg font-medium py-2 border-b border-gray-200 dark:border-gray-800 hover:text-primary transition-colors" href="./about.html">About Us</a>
+            <a class="text-lg font-medium py-2 border-b border-gray-200 dark:border-gray-800 hover:text-primary transition-colors" href="./gallery.html">Gallery</a>
+            <a class="text-lg font-medium py-2 border-b border-gray-200 dark:border-gray-800 hover:text-primary transition-colors" href="./product-list-page.html">Products</a>
+            <a href="./contact.html">
+                <button
+                    class="w-full mt-4 items-center justify-center rounded-full h-10 px-6 bg-primary text-white text-sm font-bold shadow-lg transition-transform hover:scale-105">
+                    Contact Us
+                </button>
+            </a>
+        </nav>
+    </div>
+</header>
+
+
+<!--Main-->
+        <main class="flex-grow">
+            <div class="mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:py-24">
+                <div class="flex flex-col items-center text-center">
+                    <p class="text-base font-semibold uppercase tracking-wider text-primary">Our Commitment</p>
+                    <h2 class="mt-2 text-4xl font-extrabold tracking-tight sm:text-5xl">Accessibility for All</h2>
+                    <p class="mt-6 max-w-2xl text-lg text-[#0f1a23]/80 dark:text-[#f5f7f8]/80">
+                        Technotex is committed to ensuring digital accessibility for people with disabilities. We are
+                        continually improving the user experience for everyone and applying the
+                        relevant accessibility standards.
+                    </p>
+                </div>
+                <div class="mt-16 space-y-12">
+                    <section>
+                        <h3 class="text-2xl font-bold tracking-tight">Conformance Status</h3>
+                        <p class="mt-4 text-base leading-7 text-[#0f1a23]/80 dark:text-[#f5f7f8]/80">
+                            The Web Content Accessibility Guidelines (WCAG) defines requirements for designers and
+                            developers to improve accessibility for people with disabilities. This website
+                            partially conforms to WCAG 2.1 level AA. Partially conformant means that some parts of the
+                            content do not yet fully conform to the accessibility standard. We are
+                            actively working to address these issues.
+                        </p>
+                    </section>
+                    <section>
+                        <h3 class="text-2xl font-bold tracking-tight">Accessibility Features</h3>
+                        <ul
+                            class="mt-4 list-disc space-y-2 pl-6 text-base leading-7 text-[#0f1a23]/80 dark:text-[#f5f7f8]/80">
+                            <li><span class="font-semibold">Keyboard Navigation:</span> Most website functions can be
+                                accessed using a keyboard.</li>
+                            <li><span class="font-semibold">Alternative Text:</span> Images have descriptive alt text
+                                for screen readers.</li>
+                            <li><span class="font-semibold">Color Contrast:</span> We maintain high contrast between
+                                text and background to ensure readability.</li>
+                            <li><span class="font-semibold">Responsive Design:</span> The website adapts to different
+                                screen sizes and orientations.</li>
+                            <li><span class="font-semibold">Clear Structure:</span> Content is organized logically with
+                                clear headings and landmarks.</li>
+                        </ul>
+                    </section>
+                    <section>
+                        <h3 class="text-2xl font-bold tracking-tight">Feedback &amp; Contact</h3>
+                        <p class="mt-4 text-base leading-7 text-[#0f1a23]/80 dark:text-[#f5f7f8]/80">
+                            We welcome your feedback on the accessibility of this website. Please let us know if you
+                            encounter accessibility barriers. We aim to respond to feedback within 5
+                            business days.
+                        </p>
+                        <div class="mt-4 space-y-2 text-[#0f1a23]/80 dark:text-[#f5f7f8]/80">
+                            <p><strong>Email:</strong> <a class="text-primary hover:underline"
+                                    href="mailto:accessibility@technotex.com">accessibility@technotex.com</a></p>
+                            <p><strong>Phone:</strong> <a class="text-primary hover:underline"
+                                    href="tel:+1-555-123-4567">+1-555-123-4567</a></p>
+                        </div>
+                    </section>
+                    <section>
+                        <h3 class="text-2xl font-bold tracking-tight">Technical Specifications</h3>
+                        <p class="mt-4 text-base leading-7 text-[#0f1a23]/80 dark:text-[#f5f7f8]/80">
+                            Accessibility of this website relies on the following technologies to work with the
+                            particular combination of web browser and any assistive technologies or plugins
+                            installed on your computer: HTML, CSS, and JavaScript.
+                        </p>
+                    </section>
+                    <section>
+                        <h3 class="text-2xl font-bold tracking-tight">Limitations and Alternatives</h3>
+                        <p class="mt-4 text-base leading-7 text-[#0f1a23]/80 dark:text-[#f5f7f8]/80">
+                            Despite our best efforts to ensure accessibility, there may be some limitations. We are
+                            actively seeking solutions to address these. If you need assistance, please
+                            contact us using the methods above.
+                        </p>
+                    </section>
+                    <section>
+                        <h3 class="text-2xl font-bold tracking-tight">Assessment &amp; Date</h3>
+                        <p class="mt-4 text-base leading-7 text-[#0f1a23]/80 dark:text-[#f5f7f8]/80">
+                            Technotex assessed the accessibility of this website through self-evaluation and external
+                            audits. This statement was created on November 15, 2024, and will be reviewed
+                            annually.
+                        </p>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+
+
+     <!--Footer-->
+<footer class="bg-background-light dark:bg-background-dark border-t border-primary/10">
+    <div class="container mx-auto px-4 py-16">
+        
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-10 border-b pb-12 border-primary/10">
+
+            <div class="col-span-2 lg:col-span-2 flex flex-col gap-4">
+                <div class="flex items-center gap-3">
+                     <img class="h-7 w-7 text-primary" src="photo_6244419846502731125_x.jpg">
+            </img>
+                    <span class="text-xl font-bold">Technotex</span>
+                </div>
+                <p class="text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 max-w-sm">
+                    Engineering high-performance textile solutions for a sustainable future. Driving innovation across industries.
+                </p>
+            </div>
+
+            <div class="col-span-1">
+                <h3 class="text-lg font-semibold mb-4 text-primary">Quick Links</h3>
+                <nav class="flex flex-col gap-3 text-sm">
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./home.html">Home</a>
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./gallery.html">Gallery</a>
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./product-list-page.html">Products</a>
+                </nav>
+            </div>
+
+            <div class="col-span-1">
+                <h3 class="text-lg font-semibold mb-4 text-primary">Company</h3>
+                <nav class="flex flex-col gap-3 text-sm">
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./about.html">About Us</a>
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./terms-conditions.html">Terms & Conditions</a>
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./privacy-policy.html">Privacy Policy</a>
+                    <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./sustainability.html">Sustainability</a>
+                </nav>
+            </div>
+
+            <div class="col-span-2 md:col-span-1">
+                <h3 class="text-lg font-semibold mb-4 text-primary">Get In Touch</h3>
+                <p class="text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 mb-4">
+                    Email: sales@technotexcorp.in
+                </p>
+                <p class="text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 mb-4">
+                    Phone: +91 7003021505
+                </p>
+                  <p class="text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 mb-4">
+                    Address: 12/1/32, Feeder road, Shyamnagar, North 24 parganas - 743127, Kolkata, West bengal, India
+                </p>
+                <div class="flex gap-4">
+                    <a href="#" class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors">
+                        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">...</svg> </a>
+                    <a href="#" class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors">
+                        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">...</svg> </a>
+                    <a href="#" class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors">
+                        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">...</svg> </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-8 flex flex-col items-center justify-between gap-4 md:flex-row">
+            <p class="text-sm text-[#0f1a23]/50 dark:text-[#f5f7f8]/50">
+                © 2025 Technotex. All rights reserved.
+            </p>
+            <nav class="flex gap-4 text-xs">
+                <a class="text-[#0f1a23]/50 dark:text-[#f5f7f8]/50 hover:text-primary transition-colors" href="./accessibility.html">Accessibility</a>
+                <a class="text-[#0f1a23]/50 dark:text-[#f5f7f8]/50 hover:text-primary transition-colors" href="./sitemap.html">Sitemap</a>
+            </nav>
+        </div>
+
+    </div>
+</footer>
+  <!--Javascript-->
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // 1. Get references to the button and the menu container
+    const toggleButton = document.getElementById('mobile-menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    // 2. Add a click listener to the toggle button
+    if (toggleButton && mobileMenu) {
+        toggleButton.addEventListener('click', function() {
+            // Toggles the 'hidden' Tailwind class on the mobile menu element
+            mobileMenu.classList.toggle('hidden');
+        });
+    }
+});
+
+</script>
+</body>
+
+</html>

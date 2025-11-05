@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Technotex</title>
+  <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap"
+    rel="stylesheet" />
+  
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+
+            "primary": "#0689f4",
+            "background-light": "#f5f7f8",
+            "background-dark": "#0f1a23",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    .font-display {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+  <link rel="stylesheet" href="assets/scrollbar.css" />
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark text-black dark:text-white">
+  <div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+    <div class="flex h-full grow flex-col">
+
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800">
+  <div class="container mx-auto px-4">
+    <div class="flex h-20 items-center justify-between">
+      
+      <a class="flex items-center gap-3 text-gray-900 dark:text-white" href="#">
+        <img class="h-14 w-14 text-primary" src="Assets/logowhite.jpg">
+      </img>
+        <span class="text-xl font-bold tracking-tighter">Technotex</span>
+      </a>
+
+      <nav class="hidden items-center gap-8 md:flex text-gray-600 dark:text-gray-300">
+        <a class="text-sm font-bold text-primary dark:text-primary" href="./home.html">Home</a>
+        <a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="./about.html">About Us</a>
+        <a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="./gallery.html">Gallery</a>
+        <a class="text-sm font-medium hover:text-primary dark:hover:text-primary transition-colors" href="./product-list-page.html">Products</a>
+      </nav>
+
+      <a href="./contact.html">
+        <button class="hidden min-w-[120px] items-center justify-center rounded-full h-10 px-6 bg-primary text-white text-sm font-bold shadow-lg transition-transform hover:scale-105 md:flex">
+          Contact Us
+        </button>
+      </a>
+      
+      <button id="mobile-menu-toggle" class="md:hidden p-2 rounded-lg text-gray-900 dark:text-white hover:text-primary transition-colors" aria-label="Toggle Menu">
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16m-7 6h7" />
+        </svg>
+      </button>
+
+    </div>
+  </div>
+
+  <div id="mobile-menu" class="hidden absolute top-[80px] left-0 w-full bg-background-light dark:bg-background-dark shadow-xl md:hidden z-50">
+    <nav class="flex flex-col gap-4 p-4 text-gray-800 dark:text-gray-200">
+      <a class="text-lg font-bold py-2 border-b border-gray-200 dark:border-gray-800 text-primary" href="./home.html">Home</a>
+      <a class="text-lg font-medium py-2 border-b border-gray-200 dark:border-gray-800 hover:text-primary transition-colors" href="./about.html">About Us</a>
+      <a class="text-lg font-medium py-2 border-b border-gray-200 dark:border-gray-800 hover:text-primary transition-colors" href="./gallery.html">Gallery</a>
+      <a class="text-lg font-medium py-2 border-b border-gray-200 dark:border-gray-800 hover:text-primary transition-colors" href="./product-list-page.html">Products</a>
+      <a href="./contact.html">
+        <button
+          class="w-full mt-4 items-center justify-center rounded-full h-10 px-6 bg-primary text-white text-sm font-bold shadow-lg transition-transform hover:scale-105">
+          Contact Us
+        </button>
+      </a>
+    </nav>
+  </div>
+</header>
+
+
+<main class="flex justify-center py-10 md:py-20">
+  <div class="flex flex-col max-w-6xl px-4 md:px-8 **w-full**"> 
+<section class="w-full">
+   <div
+       class="relative min-h-[500px] flex flex-col justify-center items-center rounded-xl overflow-hidden p-8 md:p-12 bg-cover bg-center"
+       style='background-image: linear-gradient(to top, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.1) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuD4U6eYM2Nui6i-pvwUDm9jMevGcvyjtcET8wWoBXKSltUz6ZNR7dB-bDeFz3bs9bXIKenlpvirhqO6Wc9fRphnalVSn66RNZosjJ0GnELWJXkA5sUaQE2bJ-o3NkzAfcuvsZlEmj_2Xq9z8RnZt0NWlittzHV-_M_aRmNjfYKaPOoAKV_vS50wIOzIvrwVL5tBymyMxNCP-NpJPxQuyqNrAFi1wAwSNIpthw_icJTwalkA-IirvA06C-JL8J2eD2IrNjnoaYof3G9i");'>
+       
+       <div class="max-w-3xl text-white space-y-6 text-center" data-aos="fade-in" data-aos-duration="1000">
+           <h1 class="text-4xl md:text-6xl font-black tracking-tighter">Engineered Textiles for a Smarter Future
+           </h1>
+           <p class="text-base md:text-lg text-white/80">Technotex is at the forefront of technical textile
+               innovation, crafting high-performance materials that redefine industry standards. Our commitment to
+               precision engineering and sustainable practices ensures that our products not only meet but exceed the
+               demands of tomorrow's applications.</p>
+           
+<a class="mx-auto flex items-center justify-center rounded-full h-10 px-3 text-sm bg-primary text-white font-bold tracking-wide hover:bg-primary/90 transition-colors" href="./contact.html">Contact Us</a>       </div>
+   </div>
+</section>
+<section class="py-16 md:py-24">
+         <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+           <div data-aos="fade-right">
+             <h2 class="text-3xl font-bold tracking-tight mb-4">About Us</h2>
+             <p class="text-black/60 dark:text-white/60 mb-8">Technotex is a leader in technical textiles,
+               specializing in advanced coated and laminated fabric products. With decades of experience, we serve a
+               wide range of industrial and commercial applications, providing innovative solutions that push the
+               boundaries of material science.</p>
+           </div>
+           <div class="bg-primary/10 dark:bg-primary/20 p-8 md:p-12 rounded-xl" data-aos="fade-left">
+             <h3 class="text-2xl font-bold tracking-tight text-primary mb-4">Our Vision</h3>
+             <p class="text-black/80 dark:text-white/80">To be the global benchmark for technical textile innovation,
+               driving progress and sustainability in every industry we touch. We envision a future where our
+               materials enable groundbreaking advancements, fostering a safer, more efficient, and interconnected
+               world.</p>
+           </div>
+         </div>
+       </section>
+
+<section class="py-16 md:py-24 bg-background-light dark:bg-background-dark">
+         <h2 class="text-3xl font-bold tracking-tight text-center mb-12" data-aos="fade-up">Featured Products</h2>
+         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+           <div
+             class="group flex flex-col gap-4 bg-white dark:bg-background-dark border border-black/10 dark:border-white/10 rounded-lg p-6 hover:shadow-xl transition-shadow duration-300" 
+             data-aos="fade-up" data-aos-delay="100">
+             <div class="w-full aspect-video bg-gray-200 dark:bg-gray-700 rounded-md overflow-hidden">
+             </div>
+             <div>
+               <h3 class="text-lg font-semibold text-black dark:text-white">High-Abrasion Laminates</h3>
+               <p class="text-sm text-black/60 dark:text-white/60">Engineered for extreme durability and resistance
+                 in high-wear environments.</p>
+             </div>
+           </div>
+           <div
+             class="group flex flex-col gap-4 bg-white dark:bg-background-dark border border-black/10 dark:border-white/10 rounded-lg p-6 hover:shadow-xl transition-shadow duration-300"
+             data-aos="fade-up" data-aos-delay="200">
+             <div class="w-full aspect-video bg-gray-200 dark:bg-gray-700 rounded-md overflow-hidden">
+             </div>
+             <div>
+               <h3 class="text-lg font-semibold text-black dark:text-white">Flame-Retardant Coatings</h3>
+               <p class="text-sm text-black/60 dark:text-white/60">Advanced safety textiles that meet rigorous
+                 fire-resistance standards.</p>
+             </div>
+           </div>
+           <div
+             class="group flex flex-col gap-4 bg-white dark:bg-background-dark border border-black/10 dark:border-white/10 rounded-lg p-6 hover:shadow-xl transition-shadow duration-300"
+             data-aos="fade-up" data-aos-delay="300">
+             <div class="w-full aspect-video bg-gray-200 dark:bg-gray-700 rounded-md overflow-hidden">
+             </div>
+             <div>
+               <h3 class="text-lg font-semibold text-black dark:text-white">Antimicrobial Fabrics</h3>
+               <p class="text-sm text-black/60 dark:text-white/60">Specialized textiles for healthcare and hygiene
+                 applications, inhibiting microbial growth.</p>
+             </div>
+           </div>
+         </div>
+       </section>
+
+
+
+<section class="py-16 md:py-24 bg-background-light dark:bg-background-dark">
+  <div class="max-w-6xl mx-auto px-4 space-y-12">
+    <div class="text-center space-y-4" data-aos="fade-up">
+      <h2 class="text-3xl font-bold tracking-tight">Innovation at the Core</h2>
+      <p class="text-lg text-black/60 dark:text-white/60 max-w-3xl mx-auto">Technotex's technology is the
+        foundation of our high-performance textiles. We combine cutting-edge techniques with a deep
+        understanding of material science to create products that meet the most demanding requirements.</p>
+    </div>
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8"> 
+    
+      <div
+        class="flex flex-col gap-4 p-6 rounded-xl border border-black/10 dark:border-white/10 bg-white dark:bg-black transition duration-300 ease-in-out shadow-md hover:shadow-xl hover:scale-[1.02] cursor-pointer"
+        data-aos="fade-up" data-aos-delay="100">
+        <div class="text-primary">
+          <svg fill="currentColor" height="28px" viewBox="0 0 256 256" width="28px"
+            xmlns="http://www.w.org/2000/svg">
+            <path
+              d="M232,32a8,8,0,0,0-8-8c-44.08,0-89.31,49.71-114.43,82.63A60,60,0,0,0,32,164c0,30.88-19.54,44.73-20.47,45.37A8,8,0,0,0,16,224H92a60,60,0,0,0,57.37-77.57C182.3,121.31,232,76.08,232,32ZM92,208H34.63C41.38,198.41,48,183.92,48,164a44,44,0,1,1,44,44Zm32.42-94.45q5.14-6.66,10.09-12.55A76.23,76.23,0,0,1,155,121.49q-5.9,4.94-12.55,10.09A60.54,60.54,0,0,0,124.42,113.55Zm42.7-2.68a92.57,92.57,0,0,0-22-22c31.78-34.53,55.75-45,69.9-47.91C212.17,55.12,201.65,79.09,167.12,110.87Z">
+            </path>
+          </svg>
+        </div>
+        <div class="space-y-1">
+          <h3 class="text-lg font-semibold text-black dark:text-white">Coating Expertise</h3>
+          <p class="text-sm text-black/60 dark:text-white/60">Advanced coating technologies for enhanced
+            durability, weather resistance, and specialized functionalities.</p>
+        </div>
+      </div>
+
+      <div
+        class="flex flex-col gap-4 p-6 rounded-xl border border-black/10 dark:border-white/10 bg-white dark:bg-black transition duration-300 ease-in-out shadow-md hover:shadow-xl hover:scale-[1.02] cursor-pointer"
+        data-aos="fade-up" data-aos-delay="200">
+        <div class="text-primary">
+          <svg fill="currentColor" height="28px" viewBox="0 0 256 256" width="28px"
+            xmlns="http://www.w.org/2000/svg">
+            <path
+              d="M230.91,172A8,8,0,0,1,228,182.91l-96,56a8,8,0,0,1-8.06,0l-96-56A8,8,0,0,1,36,169.09l92,53.65,92-53.65A8,8,0,0,1,230.91,172ZM220,121.09l-92,53.65L36,121.09A8,8,0,0,0,28,134.91l96,56a8,8,0,0,0,8.06,0l96-56A8,8,0,1,0,220,121.09ZM24,80a8,8,0,0,1,4-6.91l96-56a8,8,0,0,1,8.06,0l96,56a8,8,0,0,1,0,13.82l-96,56a8,8,0,0,1-8.06,0l-96-56A8,8,0,0,1,24,80Zm23.88,0L128,126.74,208.12,80,128,33.26Z">
+            </path>
+          </svg>
+        </div>
+        <div class="space-y-1">
+          <h3 class="text-lg font-semibold text-black dark:text-white">Lamination Mastery</h3>
+          <p class="text-sm text-black/60 dark:text-white/60">Expert lamination processes for creating
+            multi-layered materials with superior performance characteristics.</p>
+        </div>
+      </div>
+
+      <div
+        class="flex flex-col gap-4 p-6 rounded-xl border border-black/10 dark:border-white/10 bg-white dark:bg-black transition duration-300 ease-in-out shadow-md hover:shadow-xl hover:scale-[1.02] cursor-pointer"
+        data-aos="fade-up" data-aos-delay="300">
+        <div class="text-primary">
+          <svg fill="currentColor" height="28px" viewBox="0 0 256 256" width="28px"
+            xmlns="http://www.w.org/2000/svg">
+            <path
+              d="M170.48,115.7A44,44,0,0,0,140,40H72a8,8,0,0,0-8,8V200a8,8,0,0,0,8,8h80a48,48,0,0,0,18.48-92.3ZM80,56h60a28,28,0,0,1,0,56H80Zm72,136H80V128h72a32,32,0,0,1,0,64Z">
+            </path>
+          </svg>
+        </div>
+        <div class="space-y-1">
+          <h3 class="text-lg font-semibold text-black dark:text-white">Precision Weaving</h3>
+          <p class="text-sm text-black/60 dark:text-white/60">Precision weaving techniques for producing
+            high-strength, lightweight fabrics with tailored properties.</p>
+        </div>
+      </div>
+
+      <div
+        class="flex flex-col gap-4 p-6 rounded-xl border border-black/10 dark:border-white/10 bg-white dark:bg-black transition duration-300 ease-in-out shadow-md hover:shadow-xl hover:scale-[1.02] cursor-pointer"
+        data-aos="fade-up" data-aos-delay="400">
+        <div class="text-primary">
+          <svg fill="currentColor" height="28px" viewBox="0 0 256 256" width="28px"
+            xmlns="http://www.w.org/2000/svg">
+            <path
+              d="M223.45,40.07a8,8,0,0,0-7.52-7.52C139.8,28.08,78.82,51,52.82,94a87.09,87.09,0,0,0-12.76,49c.57,15.92,5.21,32,13.79,47.85l-19.51,19.5a8,8,0,0,0,11.32,11.32l19.5-19.51C81,210.73,97.09,215.37,113,215.94q1.67.06,3.33.06A86.93,86.93,0,0,0,162,203.18C205,177.18,227.93,116.21,223.45,40.07ZM153.75,189.5c-22.75,13.78-49.68,14-76.71.77l88.63-88.62a8,8,0,0,0-11.32-11.32L65.73,179c-13.19-27-13-54,.77-76.71,22.09-36.47,74.6-56.44,141.31-54.06C210.2,114.89,190.22,167.41,153.75,189.5Z">
+            </path>
+          </svg>
+        </div>
+        <div class="space-y-1">
+          <h3 class="text-lg font-semibold text-black dark:text-white">Sustainable Practices</h3>
+          <p class="text-sm text-black/60 dark:text-white/60">Commitment to eco-friendly materials and
+            processes, minimizing environmental impact.</p>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<section class="py-16 md:py-24 text-center">
+         <div class="max-w-3xl mx-auto space-y-6" data-aos="zoom-in-up">
+           <h2 class="text-3xl md:text-4xl font-bold tracking-tight">Experience the Technotex Difference</h2>
+           <p class="text-lg text-black/60 dark:text-white/60">Request a sample of our innovative textiles and
+             discover how they can enhance your products and applications.</p>
+           <div class="flex justify-center">
+             <a href="./contact.html"
+               class="flex items-center justify-center rounded-full h-12 px-6 bg-primary text-white text-base font-bold tracking-wide hover:bg-primary/90 transition-colors">Contact Us</a>
+           </div>
+         </div>
+       </section>
+      </div>
+    </main>
+
+
+   <footer class="bg-background-light dark:bg-background-dark border-t border-primary/10">
+  <div class="container mx-auto px-4 py-16">
+    
+    <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-10 border-b pb-12 border-primary/10">
+
+      <div class="col-span-2 lg:col-span-2 flex flex-col gap-4">
+        <div class="flex items-center gap-3">
+             <img class="h-7 w-7 text-primary" src="photo_6244419846502731125_x.jpg">
+      </img>
+          <span class="text-xl font-bold">Technotex</span>
+        </div>
+        <p class="text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 max-w-sm">
+          Engineering high-performance textile solutions for a sustainable future. Driving innovation across industries.
+        </p>
+      </div>
+
+      <div class="col-span-1">
+        <h3 class="text-lg font-semibold mb-4 text-primary">Quick Links</h3>
+        <nav class="flex flex-col gap-3 text-sm">
+          <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./home.html">Home</a>
+          <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./gallery.html">Gallery</a>
+          <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./product-list-page.html">Products</a>
+        </nav>
+      </div>
+
+      <div class="col-span-1">
+        <h3 class="text-lg font-semibold mb-4 text-primary">Company</h3>
+        <nav class="flex flex-col gap-3 text-sm">
+          <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./about.html">About Us</a>
+          <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./terms-conditions.html">Terms & Conditions</a>
+          <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./privacy-policy.html">Privacy Policy</a>
+          <a class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors" href="./sustainability.html">Sustainability</a>
+        </nav>
+      </div>
+
+      <div class="col-span-2 md:col-span-1">
+        <h3 class="text-lg font-semibold mb-4 text-primary">Get In Touch</h3>
+        <p class="text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 mb-4">
+          Email: sales@technotexcorp.in
+        </p>
+        <p class="text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 mb-4">
+          Phone: +91 7003021505
+        </p>
+          <p class="text-sm text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 mb-4">
+          Address: 12/1/32, Feeder road, Shyamnagar, North 24 parganas - 743127, Kolkata, West bengal, India
+        </p>
+        <div class="flex gap-4">
+          <a href="#" class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">...</svg> </a>
+          <a href="#" class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">...</svg> </a>
+          <a href="#" class="text-[#0f1a23]/70 dark:text-[#f5f7f8]/70 hover:text-primary transition-colors">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">...</svg> </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-8 flex flex-col items-center justify-between gap-4 md:flex-row">
+      <p class="text-sm text-[#0f1a23]/50 dark:text-[#f5f7f8]/50">
+        © 2025 Technotex. All rights reserved.
+      </p>
+      <nav class="flex gap-4 text-xs">
+        <a class="text-[#0f1a23]/50 dark:text-[#f5f7f8]/50 hover:text-primary transition-colors" href="./accessibility.html">Accessibility</a>
+        <a class="text-[#0f1a23]/50 dark:text-[#f5f7f8]/50 hover:text-primary transition-colors" href="./sitemap.html">Sitemap</a>
+      </nav>
+    </div>
+
+  </div>
+</footer>
+
+
+ <script>
+document.addEventListener('DOMContentLoaded', function() {
+  // 1. Get references to the button and the menu container
+  const toggleButton = document.getElementById('mobile-menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  // 2. Add a click listener to the toggle button
+  if (toggleButton && mobileMenu) {
+    toggleButton.addEventListener('click', function() {
+      // Toggles the 'hidden' Tailwind class on the mobile menu element
+      mobileMenu.classList.toggle('hidden');
+    });
+  }
+});
+
+</script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  AOS.init({
+    duration: 600, // Animation duration in milliseconds
+    once: true,     // Whether animation should happen only once
+    offset: 100,    // Offset (in px) from the original trigger point
+  });
+</script>
+
+</body>
+
+</html>
